@@ -1,0 +1,1 @@
+![Block schema](https://github.com/examinos/ExaGardenDoc/blob/master/Examinos_Garden_Block_Schema_1_0_full.png)
